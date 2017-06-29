@@ -1,6 +1,6 @@
 This is a prototype tool based on [OpenPonk](https://openponk.github.io/), modified and extended in a way that handles modular models with live feedback of results.
 
-For now, it supports a small subset of [Kendrick](https://ummisco.github.io/kendrick/) functionality
+For now, it supports a small subset of [Kendrick](https://ummisco.github.io/kendrick/) functionality, but is extendable for various kinds of models
 
 * [Examples of work with Kendrick models](https://github.com/bliznjan/openponk-modularity/wiki/Examples-of-work-with-Kendrick-models)
 * [Installation](https://github.com/bliznjan/openponk-modularity/wiki/Installation)
