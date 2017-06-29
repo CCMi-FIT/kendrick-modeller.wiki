@@ -1,6 +1,3 @@
-# OpenPonk-Kendrick modularity
-
-## Installation
 Installation process depends on your preferences and experience with Pharo. All options will require following code:
 
 ```smalltalk
