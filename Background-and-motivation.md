@@ -3,3 +3,11 @@ Working with modular models, where any model may consist of other models, would 
 This work presents a solution by providing models with diagram-based notations that are transformed to and from models of external execution back-end systems.
 
 The tool resulting from this case study is based on OpenPonk platform and is used for Kendrick epidemiological modeling system as the back-end.
+
+***
+
+This text and images are based on a master's thesis of Jan Blizničenko:
+
+Blizničenko, Jan. Live Visualization of Epidemiological Models. Master’s thesis.
+Czech Technical University in Prague, Faculty of Information Technology,
+2017.
