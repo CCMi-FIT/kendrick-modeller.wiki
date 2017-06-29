@@ -1,0 +1,1 @@
+# Principles of the solution
