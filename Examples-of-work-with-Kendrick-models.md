@@ -1,1 +1,0 @@
-# Examples of work with Kendrick models
