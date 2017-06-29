@@ -44,10 +44,10 @@ If you already have a Kendrick or OpenPonk in your image and do not want to repl
 * If you have both Kendrick and OpenPonk
   * replace "load." by "load: #package".
 
-## Opening the application (OpenPonk-Kendrick modularity workbench)
+## Opening the application (OpenPonk-Modularity workbench)
 Either
 * right click on background
-* select OpenPonk-Kendrick modularity
+* select OpenPonk-Modularity-Kendrick example
 
 or run following code
 ```smalltalk
