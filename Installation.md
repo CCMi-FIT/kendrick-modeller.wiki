@@ -1,18 +1,18 @@
-Installation process depends on your preferences and experience with Pharo. All options will require following code:
+Installation process depends on your preferences and experience with Pharo 8. All options will require following code:
 
 ```smalltalk
 Metacello new
-  baseline: 'OpenPonkModularity';
-  repository: 'github://bliznjan/openponk-modularity/repository';
+  baseline: 'KendrickModeller';
+  repository: 'github://CCMi-FIT/kendrick-modeller/repository';
   load.
 ```
 
 ### Easy but slow option
 Use this if you are not experienced with Pharo. Loading of code may take many minutes this way.
 
-* Download OpenPonk (alpha stable) for your platform from https://openponk.github.io/#download
+* Download OpenPonk FSM build for your platform from https://openponk.org/#download
 * Extract zip archive
-* Open OpenPonk Pharo image using openponk.sh (Linux/Mac) or OpenPonk.exe (Windows)
+* Open OpenPonk Pharo image using executable file
 * In the image, run the code above this way:
   * Click on background in the Pharo image
   * select Playground
